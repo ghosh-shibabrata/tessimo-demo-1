@@ -6,13 +6,13 @@ import { addresses, useCart } from "@/lib/cart";
 import { categories, discountPct, products, type Product } from "@/lib/catalog";
 import { categoryImage, productImage } from "@/lib/product-images";
 import { priceOptions, sortOptions, discOptions, type ListSearch } from "@/lib/listing";
-import logo from "@/assets/tessimo-logo.jpg.asset.json";
+import logo from "@/assets/tessimo-logo.png";
 import { Tilt3D } from "@/components/Tilt3D";
 
 export function Logo() {
   return (
     <Link to="/" className="group flex shrink-0 items-center gap-2">
-      <img src={logo.url} alt="" width={36} height={36} className="size-9 rounded-xl shadow-md ring-1 ring-black/5 transition-transform duration-200 group-hover:scale-105 group-hover:-rotate-3" />
+      <img src={logo} alt="Tessimo" width={36} height={36} className="size-9 rounded-xl shadow-md ring-1 ring-black/10 transition-transform duration-200 group-hover:scale-105 group-hover:-rotate-3" />
       <span className="text-xl font-extrabold tracking-tight text-foreground">tessimo</span>
     </Link>
   );
