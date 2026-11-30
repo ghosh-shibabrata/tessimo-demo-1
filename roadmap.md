@@ -1,0 +1,6 @@
+- [x] Build Tessimo store demo
+- [x] Add uploaded logo + brand colors
+- [x] Product photos
+- [x] Premium upgrade from brief: theme, home sections, product pages, category/search with filters, cart+coupons+persist, checkout+confirmation, profile, mobile bottom nav, toasts
+- [x] Product analytics: search, product view, add to cart, checkout start, order completed
+- [x] AI suggested cart from meal description (AI Gateway)

@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "events": {
+    "project.add_to_cart": {
+      "event_schema_version": 1,
+      "description": "A product was added to the cart for the first time (quantity went from 0 to 1).",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "category": {
+            "type": "string"
+          },
+          "price": {
+            "type": "number"
+          },
+          "product_id": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "product_id",
+          "category",
+          "price"
+        ],
+        "type": "object"
+      }
+    },
+    "project.ai_cart_suggested": {
+      "event_schema_version": 1,
+      "description": "The AI cart assistant returned a suggested cart for a shopper's request.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "item_count": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "item_count"
+        ],
+        "type": "object"
+      }
+    },
+    "project.checkout_started": {
+      "event_schema_version": 1,
+      "description": "A shopper clicked Proceed to checkout from the cart.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "cart_total": {
+            "type": "number"
+          },
+          "item_count": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "cart_total",
+          "item_count"
+        ],
+        "type": "object"
+      }
+    },
+    "project.order_completed": {
+      "event_schema_version": 1,
+      "description": "An order was placed successfully at checkout.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "coupon_applied": {
+            "type": "boolean"
+          },
+          "item_count": {
+            "type": "integer"
+          },
+          "order_total": {
+            "type": "number"
+          },
+          "payment_method": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "order_total",
+          "item_count",
+          "payment_method",
+          "coupon_applied"
+        ],
+        "type": "object"
+      }
+    },
+    "project.product_viewed": {
+      "event_schema_version": 1,
+      "description": "A product detail page was opened.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "category": {
+            "type": "string"
+          },
+          "price": {
+            "type": "number"
+          },
+          "product_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "product_id",
+          "category",
+          "price"
+        ],
+        "type": "object"
+      }
+    },
+    "project.search_performed": {
+      "event_schema_version": 1,
+      "description": "A shopper searched for products from the header or search page.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "query_length": {
+            "type": "integer"
+          },
+          "result_count": {
+            "type": "integer"
+          },
+          "source": {
+            "enum": [
+              "header",
+              "search_page"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "query_length",
+          "result_count",
+          "source"
+        ],
+        "type": "object"
+      }
+    }
+  }
+}
